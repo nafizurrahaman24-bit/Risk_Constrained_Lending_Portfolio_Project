@@ -1,0 +1,17 @@
+benchmark,model_group,share_pct
+observed_june_2026,"Agriculture, Fishing and Forestry",4.300000
+observed_june_2026,Construction,6.600000
+observed_june_2026,Consumer Finance,9.100000
+observed_june_2026,Industry,44.000000
+observed_june_2026,Miscellaneous,0.800000
+observed_june_2026,Other Institutional Loan,1.900000
+observed_june_2026,Trade and Commerce,32.800000
+observed_june_2026,Transport,0.500000
+equal_share,"Agriculture, Fishing and Forestry",12.500000
+equal_share,Construction,12.500000
+equal_share,Consumer Finance,12.500000
+equal_share,Industry,12.500000
+equal_share,Miscellaneous,12.500000
+equal_share,Other Institutional Loan,12.500000
+equal_share,Trade and Commerce,12.500000
+equal_share,Transport,12.500000

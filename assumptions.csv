@@ -1,0 +1,23 @@
+scenario_id,parameter,value,units,rationale,status
+base,risk_limit_Q,33.3,percent,Near the published 33.2% system classified-loan ratio and above the reconstructed 33.2034% rounded-input baseline,illustrative scenario
+risk_frontier,risk_limit_start,20,percent,Lower endpoint for the dense risk-ceiling frontier,illustrative sensitivity range
+risk_frontier,risk_limit_end,42,percent,Upper endpoint captures the point where the 50% cap makes the frontier flatten,illustrative sensitivity range
+risk_frontier,risk_limit_step,1,percentage point,One-percentage-point spacing for risk ceiling sensitivity,illustrative sensitivity range
+risk_tight_30,risk_limit_Q,30.0,percent,Tighter ceiling for sensitivity analysis; not a bank policy,illustrative scenario
+risk_relaxed_36,risk_limit_Q,36.0,percent,Looser ceiling for sensitivity analysis; not a bank policy,illustrative scenario
+base,maximum_exposure_per_group,50.0,percent,Uniform cap prevents any single group from taking over half of the normalized portfolio; not an observed rule,illustrative scenario
+realism_cap_2x,observed_share_cap_multiple,2.0,multiple,Each group is capped at two times its observed June 2026 loan share and also remains under the 50% general cap,illustrative scenario
+cap_tight_40,maximum_exposure_per_group,40.0,percent,Tighter diversification scenario; makes the 44% observed Industry share cap-infeasible as a benchmark,illustrative scenario
+cap_relaxed_60,maximum_exposure_per_group,60.0,percent,Looser concentration sensitivity; not a bank policy,illustrative scenario
+diversification_floor_1,minimum_share_each_group,1.0,percent,Optional minimum allocation for each group to show the cost of a small diversification floor,illustrative scenario
+diversification_floor_2,minimum_share_each_group,2.0,percent,Optional minimum allocation for each group to show the cost of a stronger diversification floor,illustrative scenario
+risk_stress_1_00,risk_multiplier,1.00,multiplier,Published classified-loan ratios with no additional stress,base case
+risk_stress_1_10,risk_multiplier,1.10,multiplier,Increase each group risk proxy by 10% as a stress scenario; not a forecast,illustrative scenario
+risk_stress_1_20,risk_multiplier,1.20,multiplier,Increase each group risk proxy by 20% as a stress scenario; not a forecast,illustrative scenario
+base,industry_rate_method,Volume-weighted using Table 3.9 balances,method,Combine the Table 3.13 Industry term and working-capital rates using the corresponding June 2026 balances,source-derived method
+base,industry_term_loan_balance_weight,0.567678,fraction,Derived from BDT 451426.02 crore term-loan balance over total Industry term and working-capital balances,derived
+base,industry_working_capital_balance_weight,0.432322,fraction,Derived from BDT 343788.78 crore working-capital balance over total Industry term and working-capital balances,derived
+base,objective_method,full_rate,method,Uses published lending rate before classified-loan interest-recognition adjustment,base case
+nonaccrual_zero_yield,objective_method,classified_ratio_zero_yield,method,Alternative yield assumes the classified share earns zero interest and applies rate multiplied by one minus classified-loan ratio,illustrative objective sensitivity
+nonaccrual_zero_yield_realism_2x,objective_method,classified_ratio_zero_yield,method,Combines the zero-yield classified-balance objective with a 2x observed-share cap,illustrative combined sensitivity
+nonaccrual_zero_yield_realism_2x,observed_share_cap_multiple,2.0,multiple,Each group is limited to twice its observed June 2026 share and to the general 50% cap,illustrative combined sensitivity

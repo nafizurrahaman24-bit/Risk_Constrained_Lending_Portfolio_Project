@@ -1,0 +1,9 @@
+model_group,loan_share_percent,classified_loan_ratio_percent,loan_rate_percent,all_banks_deposit_rate_percent,spread_proxy_percentage_points,loan_rate_basis
+"Agriculture, Fishing and Forestry",4.3,28.4,12.06,6.21,5.85,Direct Table 3.13 All banks rate
+Construction,6.6,32.5,11.87,6.21,5.66,Direct Table 3.13 All banks rate
+Consumer Finance,9.1,6.6,10.38,6.21,4.17,Direct Table 3.13 All banks rate
+Industry,44.0,32.5,12.413232,6.21,6.203232,Derived volume-weighted Table 3.13 rates using Table 3.9 balances
+Miscellaneous,0.8,9.3,6.79,6.21,0.58,Direct Table 3.13 All banks rate
+Other Institutional Loan,1.9,13.1,11.49,6.21,5.28,Direct Table 3.13 All banks rate
+Trade and Commerce,32.8,44.1,12.5,6.21,6.29,Direct Table 3.13 All banks rate
+Transport,0.5,29.7,10.6,6.21,4.39,Direct Table 3.13 All banks rate
